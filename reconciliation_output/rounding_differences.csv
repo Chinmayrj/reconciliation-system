@@ -1,0 +1,2 @@
+record_origin,txn_id,txn_type,platform_amount,bank_amount,amount_difference,platform_timestamp,bank_timestamp,settlement_id,batch_id,status,notes
+platform,T003,payment,150.25,150.26,0.01,2026-03-26 09:30:00,2026-03-27 09:30:00,S003,B002,rounding_difference,Small amount difference of 0.01 is within the rounding tolerance.

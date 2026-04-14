@@ -1,0 +1,2 @@
+record_origin,txn_id,txn_type,platform_amount,bank_amount,amount_difference,platform_timestamp,bank_timestamp,settlement_id,batch_id,status,notes
+platform,T004,payment,75.50,75.50,0.00,2026-03-31 23:50:00,2026-04-01 01:00:00,S004,B003,timing_issue,"Transaction is in the reporting month, but it settled in a later month."

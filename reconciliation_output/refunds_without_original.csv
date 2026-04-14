@@ -1,0 +1,2 @@
+record_origin,txn_id,txn_type,platform_amount,bank_amount,amount_difference,platform_timestamp,bank_timestamp,settlement_id,batch_id,status,notes
+bank,T999,refund,,-50.00,,,2026-03-31 10:00:00,S020,B004,refund_without_original,Refund exists in bank data but no original platform payment was found.

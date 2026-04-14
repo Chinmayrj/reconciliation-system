@@ -1,0 +1,2 @@
+record_origin,txn_id,txn_type,platform_amount,bank_amount,amount_difference,platform_timestamp,bank_timestamp,settlement_id,batch_id,status,notes
+platform,T005,payment,60.00,60.00,0.00,2026-03-30 14:20:00,2026-03-31 14:20:00,S005,B002,duplicate_in_bank,"Multiple bank entries found: S005, S006."

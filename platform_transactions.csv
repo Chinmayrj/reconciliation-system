@@ -1,0 +1,21 @@
+txn_id,payment_intent_id,amount,txn_timestamp,type,status
+T001,P001,100,3/25/2026 10:00,payment,success
+T002,P002,200,3/25/2026 11:00,payment,success
+T003,P003,150.25,3/26/2026 9:30,payment,success
+T004,P004,75.5,3/31/2026 23:50,payment,success
+T005,P005,60,3/30/2026 14:20,payment,success
+T006,P006,120,3/29/2026 16:45,payment,success
+T007,P007,50,3/28/2026 12:10,payment,success
+T008,P008,89,3/27/2026 18:05,payment,success
+T009,P009,134.5,3/26/2026 20:00,payment,success
+T010,P010,76,3/25/2026 22:15,payment,success
+T011,P011,45,3/24/2026 8:30,payment,success
+T012,P012,99,3/23/2026 19:40,payment,success
+T013,P013,110,3/22/2026 13:10,payment,success
+T014,P014,30,3/21/2026 17:25,payment,success
+T015,P015,25,3/20/2026 21:55,payment,success
+T016,P016,175,3/19/2026 15:35,payment,success
+T017,P017,220,3/18/2026 11:05,payment,success
+T018,P018,41,3/17/2026 9:15,payment,success
+T019,P019,80,3/16/2026 14:50,payment,success
+T020,P020,-50,3/30/2026 10:00,refund,success

@@ -1,0 +1,18 @@
+{
+  "report_month": "2026-03",
+  "rounding_tolerance": "0.01",
+  "platform_transaction_count": 20,
+  "bank_settlement_count": 20,
+  "platform_total_in_report_month": "1830.25",
+  "bank_total_in_report_month": "1734.76",
+  "month_total_difference": "-95.49",
+  "rounding_difference_total": "0.01",
+  "issue_counts": {
+    "duplicate_in_bank": 1,
+    "matched": 15,
+    "missing_in_bank": 2,
+    "refund_without_original": 1,
+    "rounding_difference": 1,
+    "timing_issue": 1
+  }
+}

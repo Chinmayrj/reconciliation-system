@@ -1,0 +1,3 @@
+record_origin,txn_id,txn_type,platform_amount,bank_amount,amount_difference,platform_timestamp,bank_timestamp,settlement_id,batch_id,status,notes
+platform,T019,payment,80.00,,,2026-03-16 14:50:00,,,,missing_in_bank,No bank settlement found for this platform transaction.
+platform,T020,refund,-50.00,,,2026-03-30 10:00:00,,,,missing_in_bank,No bank settlement found for this platform transaction.
